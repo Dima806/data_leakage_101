@@ -1,0 +1,6 @@
+{
+  "naive_class0_mean": 0.2938,
+  "naive_class1_mean": 0.7182,
+  "oof_class0_mean": 0.5097,
+  "oof_class1_mean": 0.5044
+}

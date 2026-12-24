@@ -1,0 +1,10 @@
+{
+  "name": "preprocessing before split",
+  "leaky": 0.736,
+  "honest": 0.672,
+  "ceiling": 0.72,
+  "model": "LogisticRegression",
+  "note": "feature selection fit before the split (p=406 > n=250)",
+  "gap": 0.064,
+  "gap_points": 6.4
+}

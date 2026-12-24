@@ -1,0 +1,54 @@
+{
+  "per_seed": [
+    {
+      "name": "tuning on the test set",
+      "leaky": 0.775,
+      "honest": 0.7042,
+      "ceiling": 0.72,
+      "model": "LogisticRegression",
+      "note": "best of 200 peeks vs a held-out set touched once",
+      "gap": 0.0708,
+      "gap_points": 7.08
+    },
+    {
+      "name": "tuning on the test set",
+      "leaky": 0.7,
+      "honest": 0.713,
+      "ceiling": 0.72,
+      "model": "LogisticRegression",
+      "note": "best of 200 peeks vs a held-out set touched once",
+      "gap": -0.013,
+      "gap_points": -1.3
+    },
+    {
+      "name": "tuning on the test set",
+      "leaky": 0.75,
+      "honest": 0.7208,
+      "ceiling": 0.72,
+      "model": "LogisticRegression",
+      "note": "best of 200 peeks vs a held-out set touched once",
+      "gap": 0.0292,
+      "gap_points": 2.92
+    },
+    {
+      "name": "tuning on the test set",
+      "leaky": 0.725,
+      "honest": 0.7026,
+      "ceiling": 0.72,
+      "model": "LogisticRegression",
+      "note": "best of 200 peeks vs a held-out set touched once",
+      "gap": 0.0224,
+      "gap_points": 2.24
+    }
+  ],
+  "mean": {
+    "name": "tuning on the test set",
+    "leaky": 0.7375,
+    "honest": 0.7102,
+    "ceiling": 0.72,
+    "model": "LogisticRegression",
+    "note": "best of 200 peeks, mean of 4 seeds",
+    "gap": 0.0273,
+    "gap_points": 2.73
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "sweep": [
+    {
+      "ceiling": 0.6,
+      "leaky": 0.9951,
+      "honest": 0.595
+    },
+    {
+      "ceiling": 0.66,
+      "leaky": 0.9946,
+      "honest": 0.662
+    },
+    {
+      "ceiling": 0.72,
+      "leaky": 0.995,
+      "honest": 0.7158
+    },
+    {
+      "ceiling": 0.78,
+      "leaky": 0.996,
+      "honest": 0.7716
+    },
+    {
+      "ceiling": 0.84,
+      "leaky": 0.9967,
+      "honest": 0.8268
+    }
+  ]
+}

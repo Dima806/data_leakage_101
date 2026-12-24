@@ -1,0 +1,10 @@
+{
+  "name": "scaler before split (unsupervised)",
+  "leaky": 0.7172,
+  "honest": 0.7174,
+  "ceiling": 0.72,
+  "model": "LogisticRegression",
+  "note": "fit scaler/imputer on all rows vs in-fold",
+  "gap": -0.0002,
+  "gap_points": -0.02
+}

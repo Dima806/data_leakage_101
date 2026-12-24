@@ -1,0 +1,64 @@
+{
+  "rows": [
+    {
+      "name": "all leaks (showpiece)",
+      "leaky": 0.995,
+      "honest": 0.7158,
+      "ceiling": 0.72,
+      "model": "LogisticRegression",
+      "note": "obvious-order pipeline vs split-first, fit-in-fold, touch-test-once",
+      "gap": 0.2792,
+      "gap_points": 27.92
+    },
+    {
+      "name": "temporal (future info)",
+      "leaky": 0.9934,
+      "honest": 0.7174,
+      "ceiling": 0.72,
+      "model": "LogisticRegression",
+      "note": "a feature knowable only after the outcome; the fix is to drop it",
+      "gap": 0.276,
+      "gap_points": 27.6
+    },
+    {
+      "name": "duplicates across split",
+      "leaky": 0.787,
+      "honest": 0.6131,
+      "ceiling": 0.72,
+      "model": "DecisionTree",
+      "note": "plain K-fold vs group-aware folds; the model memorises its twin",
+      "gap": 0.1739,
+      "gap_points": 17.39
+    },
+    {
+      "name": "target encoding (no OOF)",
+      "leaky": 0.8334,
+      "honest": 0.717,
+      "ceiling": 0.72,
+      "model": "LogisticRegression",
+      "note": "whole-dataset target mean vs out-of-fold encoding",
+      "gap": 0.1164,
+      "gap_points": 11.64
+    },
+    {
+      "name": "preprocessing before split",
+      "leaky": 0.736,
+      "honest": 0.672,
+      "ceiling": 0.72,
+      "model": "LogisticRegression",
+      "note": "feature selection fit before the split (p=406 > n=250)",
+      "gap": 0.064,
+      "gap_points": 6.4
+    },
+    {
+      "name": "tuning on the test set",
+      "leaky": 0.725,
+      "honest": 0.7047,
+      "ceiling": 0.72,
+      "model": "LogisticRegression",
+      "note": "best of 200 peeks vs a held-out set touched once",
+      "gap": 0.0203,
+      "gap_points": 2.03
+    }
+  ]
+}

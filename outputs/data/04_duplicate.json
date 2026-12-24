@@ -1,0 +1,11 @@
+{
+  "duplicate_fraction": 0.5217,
+  "name": "duplicates across split",
+  "leaky": 0.787,
+  "honest": 0.6131,
+  "ceiling": 0.72,
+  "model": "DecisionTree",
+  "note": "plain K-fold vs group-aware folds; the model memorises its twin",
+  "gap": 0.1739,
+  "gap_points": 17.39
+}

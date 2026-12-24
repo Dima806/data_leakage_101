@@ -1,0 +1,10 @@
+{
+  "name": "temporal (future info)",
+  "leaky": 0.9934,
+  "honest": 0.7174,
+  "ceiling": 0.72,
+  "model": "LogisticRegression",
+  "note": "a feature knowable only after the outcome; the fix is to drop it",
+  "gap": 0.276,
+  "gap_points": 27.6
+}

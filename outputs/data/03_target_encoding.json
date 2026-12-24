@@ -1,0 +1,10 @@
+{
+  "name": "target encoding (no OOF)",
+  "leaky": 0.8334,
+  "honest": 0.717,
+  "ceiling": 0.72,
+  "model": "LogisticRegression",
+  "note": "whole-dataset target mean vs out-of-fold encoding",
+  "gap": 0.1164,
+  "gap_points": 11.64
+}

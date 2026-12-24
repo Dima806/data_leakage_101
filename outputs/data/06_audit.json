@@ -1,0 +1,28 @@
+{
+  "detectors": [
+    {
+      "leak": "suspiciously perfect feature",
+      "fired": true,
+      "reason": "highest single-feature AUC is 'future'",
+      "evidence": 1.0
+    },
+    {
+      "leak": "duplicate rows across folds",
+      "fired": true,
+      "reason": "fraction of rows sharing an identical feature hash",
+      "evidence": 0.522
+    },
+    {
+      "leak": "step fit before the split",
+      "fired": true,
+      "reason": "a transform was fit on data outside the training fold",
+      "evidence": null
+    },
+    {
+      "leak": "test score consulted during selection",
+      "fired": true,
+      "reason": "held-out score was read 200 time(s) during selection",
+      "evidence": 200.0
+    }
+  ]
+}

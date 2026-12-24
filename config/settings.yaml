@@ -1,0 +1,38 @@
+# data_leakage_101 — arena configuration.
+# Everything the generator, pipelines, and leaks read lives here (no magic numbers in code).
+# One seed drives all randomness. The honest ceiling is PLANTED, not estimated.
+
+seed: 42
+
+data:
+  n_samples: 5000        # rows before duplicates are injected
+  n_informative: 6       # features that carry the planted signal (linear boundary)
+  n_noise: 6             # pure-noise features
+  honest_ceiling: 0.72   # the PLANTED Bayes accuracy; labels drawn so this is the truth
+  n_categories: 2500     # high-cardinality categorical -> naive target encoding memorises
+  duplicate_rate: 0.4    # fraction of rows duplicated (near-twins that span train/test)
+  missing_rate: 0.08     # fraction of entries blanked in a few numeric cols (for imputation)
+  future_noise: 0.2      # noise on the "future" feature; smaller -> closer to a perfect leak
+
+evaluation:
+  cv_folds: 5
+  test_size: 0.25
+
+# Showpiece (notebook 01): which leaks are switched ON when all leaks stack.
+leaks:
+  preprocessing: true
+  target_encoding: true
+  temporal: true
+  duplicates: true
+  test_set_tuning: true
+
+# Test-set tuning leak: many equivalent models scored on one small, repeatedly-consulted set.
+tuning:
+  trials: 200
+  consult_size: 80
+
+# High-dimensional (p > n) regime for the "selection fit before the split" demonstration.
+wide:
+  n_samples: 250
+  n_noise: 400
+  select_k: 10

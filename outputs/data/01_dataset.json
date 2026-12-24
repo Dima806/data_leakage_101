@@ -1,0 +1,8 @@
+{
+  "planted_ceiling": 0.72,
+  "beta": 1.3629,
+  "rows_total": 7000,
+  "rows_unique": 5000,
+  "numeric_features": 12,
+  "categories": 2500
+}

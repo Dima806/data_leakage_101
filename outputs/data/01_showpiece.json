@@ -1,0 +1,10 @@
+{
+  "name": "all leaks (showpiece)",
+  "leaky": 0.995,
+  "honest": 0.7158,
+  "ceiling": 0.72,
+  "model": "LogisticRegression",
+  "note": "obvious-order pipeline vs split-first, fit-in-fold, touch-test-once",
+  "gap": 0.2792,
+  "gap_points": 27.92
+}
